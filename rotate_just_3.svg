@@ -1,0 +1,29 @@
+<svg width="1000" height="1000" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <circle id="circle" cx="0" cy="0" r="60" fill="none" stroke="grey" stroke-width="10" />
+    <g id="all_but_3">
+      <use href="#circle" x="300" y="273.205080756" />
+      <use href="#circle" x="500" y="273.205080756" />
+      <use href="#circle" x="200" y="446.410161512" />
+      <use href="#circle" x="400" y="446.410161512" />
+      <use href="#circle" x="600" y="446.410161512" />
+      <use href="#circle" x="300" y="619.615242268" />
+      <use href="#circle" x="500" y="619.615242268" />
+    </g>
+    <g id="just_3">
+      <use href="#circle" x="400" y="100" />
+      <use href="#circle" x="100" y="619.615242268" />
+      <use href="#circle" x="700" y="619.615242268" />
+    </g>
+  </defs>
+  <use href="#all_but_3" x="100" y="53.589838488" />
+  <use href="#just_3" x="100" y="53.589838488">
+    <animateTransform
+      attributeName="transform"
+      attributeType="XML"
+      type="rotate"
+      values="0 500 500;60 500 500;60 500 500;0 500 500;0 500 500"
+      dur="4s"
+      repeatCount="indefinite" />
+  </use>
+</svg>
